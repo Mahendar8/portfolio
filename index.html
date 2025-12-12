@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahendar Reddy Keesara - Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #fff;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 50px 0;
+    }
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+    .hero .photo {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: linear-gradient(45deg, #dbe4ff, #ffe0f0);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 40px;
+      color: #444;
+      font-weight: bold;
+    }
+    h2 {
+      font-size: 28px;
+      margin-top: 50px;
+      margin-bottom: 10px;
+    }
+    .projects, .skills-grid, .experience {
+      display: grid;
+      gap: 20px;
+    }
+    .projects {
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .skills-grid {
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+    footer {
+      background: #fff;
+      padding: 20px;
+      margin-top: 40px;
+      text-align: center;
+      border-top: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h2 style="margin:0">Mahendar Reddy Keesara</h2>
+  </div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <section class="hero">
+    <div>
+      <h1>Hello, I'm <span style="color:#4a47ff;">Mahendar</span></h1>
+      <p>A dedicated developer from Keesara, building modern, clean and practical websites & applications.</p>
+    </div>
+    <div class="photo">MR</div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a passionate web developer with experience in frontend and backend development. I enjoy creating clean, user‑friendly websites and applications. Open for opportunities.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Job Portal Dashboard</h3>
+        <p>A job-portfolio dashboard to track applications and interviews.</p>
+      </div>
+      <div class="card">
+        <h3>Company Website</h3>
+        <p>A fully responsive business website with SEO‑friendly design.</p>
+      </div>
+      <div class="card">
+        <h3>Automation Script</h3>
+        <p>A Python-based automation tool for HR workflow tasks.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="card">HTML & CSS</div>
+      <div class="card">JavaScript</div>
+      <div class="card">React</div>
+      <div class="card">Node.js</div>
+      <div class="card">MongoDB</div>
+      <div class="card">Git & GitHub</div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="experience">
+      <div class="card">
+        <h3>Frontend Developer — ABC Tech</h3>
+        <p>2022 - Present<br>Built reusable UI components and improved product performance.</p>
+      </div>
+      <div class="card">
+        <h3>Web Developer Intern — SmallBiz</h3>
+        <p>2021<br>Created landing pages and improved website SEO.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> mahendar@example.com</p>
+    <p><strong>Phone:</strong> +91 90000 00000</p>
+    <p><strong>Location:</strong> Keesara, India</p>
+  </section>
+
+</div>
+
+<footer>
+  © 2025 Mahendar Reddy Keesara
+</footer>
+
+</body>
+</html>
